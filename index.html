@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>律枢 LexHub · 青春护航 — AI 法律风险防护平台</title>
+  <meta name="description" content="面向大学生就业全生命周期的智能法律风险防护平台">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 背景光效 -->
+  <div class="bg-effects">
+    <div class="bg-glow bg-glow--1"></div>
+    <div class="bg-glow bg-glow--2"></div>
+    <div class="bg-glow bg-glow--3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" data-view="home" class="logo-link">
+        <div class="logo-mark">
+          <i class="ri-shield-check-fill"></i>
+        </div>
+        <div class="logo-word">
+          <span class="logo-cn">律枢</span>
+          <span class="logo-en">LexHub</span>
+          <span class="logo-sub">青春护航</span>
+        </div>
+      </a>
+
+      <nav class="topbar-nav">
+        <a href="#" data-view="home" class="nav-item active">
+          <i class="ri-home-4-line"></i>
+          <span>首页</span>
+        </a>
+        <a href="#" data-view="contract" class="nav-item">
+          <i class="ri-file-search-line"></i>
+          <span>合同审查</span>
+        </a>
+        <a href="#" data-view="rights" class="nav-item">
+          <i class="ri-scales-3-line"></i>
+          <span>维权咨询</span>
+        </a>
+        <a href="#" data-view="qa" class="nav-item">
+          <i class="ri-question-answer-line"></i>
+          <span>法律问答</span>
+        </a>
+      </nav>
+
+      <div class="topbar-right">
+        <span class="tech-badge">AI 驱动</span>
+        <span id="quota-badge" class="tech-badge" style="background:rgba(251,191,36,0.1);color:#fbbf24;border-color:rgba(251,191,36,0.2);cursor:help;font-size:0.65rem;" title="本月 API 调用额度估算">额度充足</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 移动端底部导航 -->
+  <nav class="mobile-nav">
+    <a href="#" data-view="home" class="mob-nav-item active"><i class="ri-home-4-line"></i><span>首页</span></a>
+    <a href="#" data-view="contract" class="mob-nav-item"><i class="ri-file-search-line"></i><span>合同审查</span></a>
+    <a href="#" data-view="rights" class="mob-nav-item"><i class="ri-scales-3-line"></i><span>维权咨询</span></a>
+    <a href="#" data-view="qa" class="mob-nav-item"><i class="ri-question-answer-line"></i><span>法律问答</span></a>
+  </nav>
+
+  <!-- 主内容 -->
+  <main class="main-area">
+
+    <!-- ===== 首页 ===== -->
+    <div id="view-home" class="view active">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-content">
+          <div class="hero-eyebrow">🏆 服创赛 D06 赛道 · 法律 AI 应用创新</div>
+          <h1 class="hero-title">
+            大学生就业<br>
+            <em>法律风险防护</em>平台
+          </h1>
+          <p class="hero-desc">
+            从签约审查到维权仲裁，AI 全程守护你的合法权益。<br>
+            覆盖 1222 万应届生最关心的法律场景。
+          </p>
+          <div class="hero-actions">
+            <a href="#" data-view="contract" class="btn btn--primary btn--lg">
+              <i class="ri-scan-line"></i>
+              开始合同审查
+            </a>
+            <a href="#" data-view="rights" class="btn btn--outline btn--lg">
+              <i class="ri-shield-star-line"></i>
+              维权咨询
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num">1222<span class="hero-stat-unit">万</span></span>
+              <span class="hero-stat-label">2025 届毕业生</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">425<span class="hero-stat-unit">万+</span></span>
+              <span class="hero-stat-label">劳动仲裁案件</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">¥0</span>
+              <span class="hero-stat-label">全程免费使用</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 三大功能卡片 -->
+      <section class="features">
+        <div class="section-header">
+          <h2>三大核心功能</h2>
+          <p>按就业时间线，从预防到应对到执行，全链路法律决策支持</p>
+        </div>
+
+        <div class="feature-cards">
+          <div class="fcard fcard--contract feature-entry" data-target="contract">
+            <div class="fcard-icon fcard-icon--contract">
+              <i class="ri-file-search-line"></i>
+            </div>
+            <div class="fcard-phase">签约前</div>
+            <h3 class="fcard-title">合同风险扫描</h3>
+            <p class="fcard-desc">粘贴合同文本，AI 逐项识别 8 大维度风险条款、对比法定标准、生成 HR 协商话术</p>
+            <ul class="fcard-points">
+              <li>试用期 / 违约金 / 竞业限制合规审查</li>
+              <li>🤝 风险条款协商话术自动生成</li>
+              <li>📋 合规基准对比表</li>
+            </ul>
+            <div class="fcard-cta">
+              <span>开始审查</span>
+              <i class="ri-arrow-right-line"></i>
+            </div>
+          </div>
+
+          <div class="fcard fcard--rights feature-entry" data-target="rights">
+            <div class="fcard-icon fcard-icon--rights">
+              <i class="ri-scales-3-line"></i>
+            </div>
+            <div class="fcard-phase">在职期</div>
+            <h3 class="fcard-title">维权路径规划</h3>
+            <p class="fcard-desc">智能诊断案由、检索类案裁判趋势、生成维权步骤和个性化证据清单</p>
+            <ul class="fcard-points">
+              <li>🔍 案由智能诊断（劳动关系 vs 劳务关系）</li>
+              <li>📊 类案裁判趋势分析 + 胜诉率参考</li>
+              <li>📋 个性化证据收集清单</li>
+            </ul>
+            <div class="fcard-cta">
+              <span>开始咨询</span>
+              <i class="ri-arrow-right-line"></i>
+            </div>
+          </div>
+
+          <div class="fcard fcard--qa feature-entry" data-target="qa">
+            <div class="fcard-icon fcard-icon--qa">
+              <i class="ri-question-answer-line"></i>
+            </div>
+            <div class="fcard-phase">全程可用</div>
+            <h3 class="fcard-title">法律知识问答</h3>
+            <p class="fcard-desc">基于 RAG 检索增强，每条回答引用真实法规，拒绝 AI 幻觉</p>
+            <ul class="fcard-points">
+              <li>📚 得理法规 API 实时检索</li>
+              <li>⚖️ 法条原文逐字引用</li>
+              <li>💡 实操建议 + 行动指南</li>
+            </ul>
+            <div class="fcard-cta">
+              <span>开始提问</span>
+              <i class="ri-arrow-right-line"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 技术架构 -->
+      <section class="tech-section">
+        <div class="section-header">
+          <h2>技术架构</h2>
+          <p>赛事指定工具 + 法律数据 API，构建专业级法律 AI 能力</p>
+        </div>
+        <div class="tech-flow">
+          <div class="tech-node">
+            <div class="tech-node-icon"><i class="ri-user-3-line"></i></div>
+            <div class="tech-node-label">用户输入</div>
+          </div>
+          <div class="tech-arrow"><i class="ri-arrow-right-line"></i></div>
+          <div class="tech-node">
+            <div class="tech-node-icon"><i class="ri-robot-2-line"></i></div>
+            <div class="tech-node-label">意图识别<br><small>腾讯元器</small></div>
+          </div>
+          <div class="tech-arrow"><i class="ri-arrow-right-line"></i></div>
+          <div class="tech-node">
+            <div class="tech-node-icon"><i class="ri-route-line"></i></div>
+            <div class="tech-node-label">分支路由<br><small>工作流编排</small></div>
+          </div>
+          <div class="tech-arrow"><i class="ri-arrow-right-line"></i></div>
+          <div class="tech-node tech-node--highlight">
+            <div class="tech-node-icon"><i class="ri-database-2-line"></i></div>
+            <div class="tech-node-label">RAG 检索<br><small>得理 API</small></div>
+          </div>
+          <div class="tech-arrow"><i class="ri-arrow-right-line"></i></div>
+          <div class="tech-node">
+            <div class="tech-node-icon"><i class="ri-brain-line"></i></div>
+            <div class="tech-node-label">大模型分析<br><small>混元 128K</small></div>
+          </div>
+          <div class="tech-arrow"><i class="ri-arrow-right-line"></i></div>
+          <div class="tech-node">
+            <div class="tech-node-icon"><i class="ri-file-list-3-line"></i></div>
+            <div class="tech-node-label">结构化输出</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== 合同审查 ===== -->
+    <div id="view-contract" class="view">
+      <div class="view-head">
+        <h2>合同风险扫描</h2>
+        <p>粘贴三方协议 / offer / 劳动合同文本，AI 自动识别 8 大维度风险条款</p>
+      </div>
+
+      <div class="split-layout">
+        <div class="split-left">
+          <div class="panel-header">
+            <span class="panel-label">输入合同文本</span>
+            <button id="contract-clear-btn" class="btn btn--sm btn--ghost">清空</button>
+          </div>
+          <textarea id="contract-input" class="text-area text-area--tall" placeholder="请将劳动合同或三方协议全文粘贴到这里...&#10;&#10;AI 将自动审查：&#10;• 试用期是否超期&#10;• 工资是否低于最低标准&#10;• 社保公积金条款&#10;• 违约金是否合法&#10;• 竞业限制条款&#10;• 工时与加班规定&#10;• 解除条件是否合规&#10;• 其他风险条款"></textarea>
+          <button id="contract-scan-btn" class="btn btn--contract btn--full">
+            <i class="ri-scan-2-line"></i>
+            开始风险扫描
+          </button>
+        </div>
+        <div class="split-right">
+          <div id="contract-result" class="result-box">
+            <div class="empty-hint">
+              <i class="ri-file-search-line"></i>
+              <p>粘贴合同文本后点击"开始风险扫描"</p>
+              <span>AI 将自动识别风险条款并给出协商建议</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 维权咨询 ===== -->
+    <div id="view-rights" class="view">
+      <div class="view-head">
+        <h2>维权路径规划</h2>
+        <p>描述遭遇，AI 诊断案由、检索类案、生成维权路径和证据清单</p>
+      </div>
+
+      <div class="scene-bar">
+        <button class="scene-pill" data-template="我所在的公司拖欠了我的工资，已经3个月没有发放了，请帮我分析如何维权">拖欠工资</button>
+        <button class="scene-pill" data-template="我在公司工作了8个月，公司一直没有和我签订书面劳动合同，请帮我分析如何维权">不签合同</button>
+        <button class="scene-pill" data-template="公司以组织架构调整为由将我辞退，没有提前30天通知也没有支付经济补偿，请帮我分析如何维权">违法辞退</button>
+        <button class="scene-pill" data-template="公司入职以来一直不给我缴纳社保，请帮我分析如何维权">不交社保</button>
+        <button class="scene-pill" data-template="公司未经我同意单方面调整我的岗位并降低了薪资，请帮我分析如何维权">调岗降薪</button>
+        <button class="scene-pill" data-template="我在工作中受了伤，公司不给我申请工伤认定，请帮我分析如何维权">工伤</button>
+      </div>
+
+      <div id="rights-chat" class="chat-area">
+        <div class="msg msg--ai">
+          <div class="msg-avatar msg-avatar--ai"><i class="ri-shield-check-fill"></i></div>
+          <div class="msg-bubble msg-bubble--ai">
+            <p>你好！我是律枢 AI 法律助手，专门帮助大学生解决就业法律问题。</p>
+            <p>请选择上方的场景标签，或者直接描述你遇到的问题，我会为你：</p>
+            <ul>
+              <li>🔍 智能诊断案由和维权路径</li>
+              <li>📋 生成个性化证据收集清单</li>
+              <li>📊 分析同类案件的裁判趋势</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-bar">
+        <textarea id="rights-input" class="text-area text-area--short" rows="1" placeholder="描述你遇到的问题..."></textarea>
+        <button id="rights-send-btn" class="btn btn--rights">
+          <i class="ri-send-plane-2-fill"></i>
+          发送
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== 法律问答 ===== -->
+    <div id="view-qa" class="view">
+      <div class="view-head">
+        <h2>法律知识问答</h2>
+        <p>基于法规检索增强的 RAG 问答，每条回答都有法律依据</p>
+      </div>
+
+      <div class="qa-input-area">
+        <div class="qa-search-box">
+          <i class="ri-search-line qa-search-icon"></i>
+          <input id="qa-input" type="text" class="input-field qa-field" placeholder="输入您的法律问题，如：试用期最长多久？">
+          <button id="qa-send-btn" class="btn btn--qa">提问</button>
+        </div>
+        <div class="qa-suggestions">
+          <span class="qa-suggest-label">热门问题：</span>
+          <button class="qa-suggest qa-hot-btn">试用期最长多久？</button>
+          <button class="qa-suggest qa-hot-btn">N+1 是什么意思？</button>
+          <button class="qa-suggest qa-hot-btn">加班费怎么算？</button>
+          <button class="qa-suggest qa-hot-btn">经济补偿金标准？</button>
+        </div>
+      </div>
+
+      <div id="qa-result" class="qa-result-area">
+        <!-- 动态渲染 -->
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/parsers.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
